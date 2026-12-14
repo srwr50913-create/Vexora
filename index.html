@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vexora — Video Downloader</title>
+  <meta name="description" content="Vexora is a fast and easy online social media video downloader. Paste a video link to see the download options." />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%236d5efc'/%3E%3Cpath d='M16 8v11m0 0l-5-5m5 5l5-5M9 24h14' stroke='white' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round' fill='none'/%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="logo" href="#top">
+        <span class="logo-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="20" height="20"><path d="M12 4v10m0 0l-4-4m4 4l4-4M5 20h14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </span>
+        <span class="logo-text">Vexora</span>
+      </a>
+      <nav class="nav" aria-label="Main">
+        <a href="#how">How it works</a>
+        <a href="#features">Features</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="wrap">
+        <p class="eyebrow">Fast · Free · No sign-up</p>
+        <h1>Download social media videos<br class="br-lg" /> in three steps</h1>
+        <p class="lede">
+          Paste a video link and Vexora shows you the download options that are
+          available for the platform. Clean, modern, and easy to use on any screen.
+        </p>
+
+        <form class="downloader" id="download-form" novalidate>
+          <label class="sr-only" for="video-url">Video link</label>
+          <div class="input-row">
+            <input
+              id="video-url"
+              name="video-url"
+              type="url"
+              inputmode="url"
+              autocomplete="off"
+              placeholder="https://www.tiktok.com/@user/video/123456"
+              aria-describedby="url-hint"
+            />
+            <button type="submit" class="btn btn-primary">
+              <span class="btn-label">Get options</span>
+            </button>
+          </div>
+          <div class="input-actions">
+            <button type="button" class="btn btn-ghost" id="paste-btn">Paste</button>
+            <button type="button" class="btn btn-ghost" id="clear-btn">Clear</button>
+            <span class="hint" id="url-hint">Works with TikTok, Instagram, YouTube, Facebook, X, Vimeo and Reddit.</span>
+          </div>
+          <p class="form-error" id="form-error" role="alert" hidden></p>
+        </form>
+
+        <div class="platforms" aria-label="Supported platforms">
+          <span class="chip">TikTok</span>
+          <span class="chip">Instagram</span>
+          <span class="chip">YouTube</span>
+          <span class="chip">Facebook</span>
+          <span class="chip">X</span>
+          <span class="chip">Vimeo</span>
+          <span class="chip">Reddit</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="results-section" aria-live="polite">
+      <div class="wrap">
+        <div class="card results" id="results" hidden>
+          <div class="results-head">
+            <div>
+              <p class="results-platform" id="results-platform">Platform</p>
+              <h2 class="results-title" id="results-title">Video</h2>
+            </div>
+            <button type="button" class="btn btn-ghost" id="reset-btn">New link</button>
+          </div>
+          <ul class="options" id="options-list"></ul>
+          <p class="results-note">
+            This page shows the options only. To get the real files, the site needs
+            a server that fetches the video from the source.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="how">
+      <div class="wrap">
+        <h2 class="section-title">How it works</h2>
+        <ol class="steps">
+          <li>
+            <span class="step-num">1</span>
+            <h3>Copy the link</h3>
+            <p>Open the video in its app or browser and copy the link from the share menu.</p>
+          </li>
+          <li>
+            <span class="step-num">2</span>
+            <h3>Paste it here</h3>
+            <p>Put the link in the box above and press “Get options”.</p>
+          </li>
+          <li>
+            <span class="step-num">3</span>
+            <h3>Pick a format</h3>
+            <p>Choose the quality or the audio file that you want, then save it.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="features">
+      <div class="wrap">
+        <h2 class="section-title">Why Vexora</h2>
+        <div class="features">
+          <article class="feature">
+            <h3>Fast</h3>
+            <p>No queues and no waiting screens. You get the options right away.</p>
+          </article>
+          <article class="feature">
+            <h3>Works on mobile</h3>
+            <p>The layout fits phones, tablets and desktops. No app to install.</p>
+          </article>
+          <article class="feature">
+            <h3>No account</h3>
+            <p>No sign-up form and no email. Open the page and paste a link.</p>
+          </article>
+          <article class="feature">
+            <h3>Clear options</h3>
+            <p>You see each format, the quality and the file size before you save.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="faq">
+      <div class="wrap">
+        <h2 class="section-title">Questions</h2>
+        <div class="faq">
+          <details>
+            <summary>Is it free?</summary>
+            <p>Yes. The page is free and needs no account.</p>
+          </details>
+          <details>
+            <summary>Which sites work?</summary>
+            <p>TikTok, Instagram, YouTube, Facebook, X, Vimeo and Reddit links.</p>
+          </details>
+          <details>
+            <summary>Can I download any video?</summary>
+            <p>No. Save only videos that you own or that you have permission to download. Respect the rights of the owner.</p>
+          </details>
+          <details>
+            <summary>Why do the buttons not save a file?</summary>
+            <p>This version is the interface only. A server is needed to fetch the video from the source and send it to you.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p>© <span id="year">2026</span> Vexora</p>
+      <p class="footer-note">Save only videos you own or have permission to download.</p>
+    </div>
+  </footer>
+
+  <script src="assets/app.js"></script>
+</body>
+</html>
